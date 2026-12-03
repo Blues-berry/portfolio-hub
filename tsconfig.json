@@ -36,6 +36,7 @@
     ".next/dev/types/**/*.ts"
   ],
   "exclude": [
+    ".worktrees",
     "node_modules",
     "games"
   ]

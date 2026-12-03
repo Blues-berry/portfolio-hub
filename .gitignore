@@ -33,3 +33,6 @@ homepage-*.png
 # TypeScript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local checkouts and archives
+/.worktrees/

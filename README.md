@@ -3,6 +3,9 @@
 A bilingual portfolio for projects spanning remote physiology, computer vision,
 and in-browser machine learning.
 
+Start with the [game workspace index](docs/GAME_WORKSPACE.md) for game source
+paths, playable demos, itch.io packages, and the history of the former checkouts.
+
 ## Local development
 
 ```bash

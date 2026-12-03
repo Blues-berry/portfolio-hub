@@ -12,3 +12,5 @@ tmp/
 deploy/
 build_resume_0803.py
 homepage*.png
+launch/
+.worktrees/

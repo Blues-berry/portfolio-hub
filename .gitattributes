@@ -1,0 +1,2 @@
+# Preserve the original bytes of the archived launch files across platforms.
+/launch/itchio-2026-11-02/** -text
